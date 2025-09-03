@@ -1,0 +1,79 @@
+#course-page{
+    margin: 4rem 0;
+}
+#course-page .section-description{
+    align-items: center;
+    gap: 4rem;
+}
+#course-page .section-description h3{
+    width: 50%;
+}
+#course-page .section-description p{
+    padding: 1rem 0;
+}
+.course-video{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.topics-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.topic{
+    background-color: var(--color-white);
+    width:483px;
+    height: auto;
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+.topic>span{
+    font-size: 40px;
+    font-weight: bold;
+    position: relative;
+    display: flex;
+    justify-content: end;
+}
+.topic .body-text{
+    padding: 0;
+}
+.topic h5{
+    font-size: 16px;
+    font-weight:600;
+    padding: 3rem 0;
+}
+.lessons{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.lesson{
+    width: 100%;
+    border: 1px solid var(--color-grey);
+    border-radius: 12px;
+    padding: 1.2rem 1.6rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+.lesson-description{
+    width: 90%;
+}
+.lesson_icon{
+    background-color: var(--color-bg1);
+    color: var(--color-darker-grey);
+    font-size: 0.9rem;
+    width: 35%;
+    height: 10%;
+    padding: .5rem .2rem;
+    display: flex;
+    gap: 0.5rem;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lesson-name{
+    font-size: .9rem;
+}

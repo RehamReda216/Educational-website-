@@ -1,0 +1,62 @@
+#courses-page{
+    margin: 4rem 0;
+}
+#courses-page .section-description{
+    gap: 3rem;
+    align-items: flex-start;
+}
+#courses-page .section-description p{
+    padding: 1rem 0;
+}
+.courses-details{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+.courses-detail{
+    background-color: var(--color-bg);
+    padding: 2rem;
+    border-radius: 12px;
+}
+.courses-detail .btn{
+    width: 18%;
+}
+.course-imgs{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+.course-imgs img{
+    border-radius: 8px;
+}
+.curriculum-container{
+    border: var(--color-grey) 1px solid;
+    border-radius: 10px;
+}
+.curriculum-container h5{
+    padding: 2rem;
+    border-bottom: var(--color-grey) 1px solid;
+}
+.curriculum-cards{
+    padding: 0 2rem;
+    display: flex;
+    gap: 3rem;
+}
+.curriculum-card:last-child{
+    border-right: none;
+}
+.curriculum-card{
+    padding: 1rem;
+    border-right: var(--color-grey) 1px solid;
+}
+
+.curriculum-card span{
+    font-size: 40px;
+    font-weight: bold;
+}
+.curriculum-card > p{
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-darker-grey);
+}

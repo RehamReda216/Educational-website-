@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Website</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- FontAwesome CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="container nav__container">
+            <div class="nav-left">
+                <div class="logo_container">
+                    <img src="./images/logo.png" alt="logo">
+                </div>
+                <ul class="nav_menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-btns">
+                    <a href="signup.html" class="btn">Sign Up</a>
+                    <a href="login.html" class="btn btn-primary login-btn">Login</a>
+            </div>
+            <button id="open-menu-btn"><i class="uil uil-bars"></i></button>
+            <button id="close-menu-btn"><i class="uil uil-multiply"></i></button>
+        </div>
+    </nav>
+    <section id="signup-page"> 
+        <div class="container form-page-container">
+            <div class="testimonials-part">
+                <div class="section-description">
+                    <div class="description-text">
+                        <h3>Students Testimonials</h3>
+                        <p class="body-text">
+                            Lorem ipsum dolor, sit amet consectetur
+                            adipisicing elit. Ab similique alias
+                            possimus architecto nobis dolorum fugit tempore.
+                            Dolore quisquam dolores at laborum, iusto magnam 
+                            architecto aliquid quae totam tempore voluptatum.
+                        </p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="body-text">The web design course provided a solid foundation for me. The instructors were knowledgeable and supportive, and the interactive learning environment was engaging. I highly recommend it!</p>
+                    <div class="user-container">
+                        <div class="user-info">
+                            <img src="./images/user1.png" alt="user1">
+                            <span>Jason M</span>
+                        </div>
+                        <button class="read-btn">Read Full Story</button>
+                    </div>
+                </div>
+            </div>
+            <div class="form-part">
+                    <div class="description-text">
+                        <h3>Sign Up</h3>
+                        <p class="body-text">
+                            Create an account to unlock exclusive features.
+                        </p>
+                    </div>
+                    <form id="myForm">
+                        <div class="form-fields">
+                            <div class="field">
+                                <label>Full Name</label>
+                                <input type="text" id="fname" name="fname" placeholder="Enter your Name">
+                            </div>
+                            <div class="field">
+                                <label>Email</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your Email">
+                            </div>
+                            <div class="field">
+                                <label for="fname">Password</label>
+                                <input type="password" id="password" name="password" placeholder="Enter your Password">
+                            </div> 
+                        </div>
+                        <div class="remember-box">
+                            <input type="checkbox" id="checkbox" class="checkbox">
+                            <label for="remember">I agree with <a href="">Terms of Use</a> and <a href="">Privacy Policy</a></label>
+                        </div>
+                        <button id="loginbtn" class="btn btn-primary loginbtn">Sign Up</button>
+                        <div class="divider">
+                            <small>OR</small>
+                        </div>
+                        <button id="googlebtn" class="get-btn google-btn">  
+                            <i class="fa-brands fa-google"></i>
+                            Sign Up with Google
+                        </button>
+                        <p class="redirect-box">
+                            Already have an account?
+                            <a href="login.html">Login</a>
+                            <i class="fa-solid fa-square-up-right"></i>
+                        </p>
+                    </form>  
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-text">
+                <div class="logo_container">
+                    <img src="./images/logo.png" alt="logo">
+                </div>
+                <div class="footer-contact-info">
+                    <p><i class="fa-solid fa-envelope"></i>reham@skillbridge.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+91 91813 23 2309</p>
+                    <p><i class="fa-solid fa-location-dot"></i>Alexandria, EGYPT</p>
+                </div>
+            </div>
+            <div class="footer-services">
+                <h2>Home</h2>
+                <ul>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#courses">Our Courses</a></li>
+                    <li><a href="#testimonials">Our Testimonials</a></li>
+                    <li><a href="#faqs">Our FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-useful-links">
+                    <h2>About Us</h2>
+                    <ul>
+                    <li><a href="#">Company</a></li>
+                    <li><a href="#">Achievements</a></li>
+                    <li><a href="#">Our Goals</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h2>Social Profiles</h2>
+                <div class="social-links">
+                    <a><i class="fa-brands fa-facebook"></i></i></a>
+                    <a><i class="fa-brands fa-twitter"></i></i></a>
+                    <a><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">
+            © 2025 Skillbridge. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>

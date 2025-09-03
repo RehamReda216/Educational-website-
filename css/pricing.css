@@ -1,0 +1,18 @@
+#pricing-page{
+    margin: 4rem 0;
+}
+.pricing-header .section-description{
+    align-items: center;
+    gap: 4rem;
+}
+.pricing-header .section-description h3{
+    width: 50%;
+}
+.pricing-header .section-description p{
+    padding: 1rem 0;
+}
+.time-buttons{
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0;
+}

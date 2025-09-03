@@ -1,0 +1,38 @@
+#about-page{
+    margin: 4rem 0;
+}
+#about-page .section-description{
+    align-items: center;
+    gap: 4rem;
+}
+#about-page .section-description h3{
+    width: 50%;
+}
+#about-page .section-description p{
+    padding: 1rem 0;
+}
+.achievements-cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+.achievements-card{
+    width: 49%;
+    background-color: var(--color-bg);
+    padding: 2rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.achievements-card .body-text{
+    padding: 0;
+}
+.icon_container{
+    width: 44px;
+    height: 44px;
+}
+.icon_container img{
+    transform: scale(.5);
+}
